@@ -14,8 +14,13 @@
 //		strcpy(numeDestinatie, "Dubai");
 //	}
 //	Calatorie(const Calatorie& c) : id(c.id) {
-//		this->numeDestinatie = new char[strlen(c.numeDestinatie) + 1];
-//		strcpy(numeDestinatie, c.numeDestinatie);
+//		if (c.numeDestinatie != nullptr) {
+//			this->numeDestinatie = new char[strlen(c.numeDestinatie) + 1];
+//			strcpy(numeDestinatie, c.numeDestinatie);
+//		}
+//		else {
+//			this->numeDestinatie = nullptr;
+//		}
 //	}
 //	~Calatorie() {
 //		delete[] this->numeDestinatie;
@@ -30,13 +35,21 @@
 //			this->numeDestinatie = new char[strlen(numeNou) + 1];
 //			strcpy(numeDestinatie, numeNou);
 //		}
+//		else {
+//			throw exception();
+//		}
 //	}
 //
 //	Calatorie& operator=(const Calatorie& c) {
 //		if (this!=&c) {
 //			delete[] this->numeDestinatie;
-//			this->numeDestinatie = new char[strlen(c.numeDestinatie) + 1];
-//			strcpy(numeDestinatie, c.numeDestinatie);
+//			if (c.numeDestinatie != nullptr) {
+//				this->numeDestinatie = new char[strlen(c.numeDestinatie) + 1];
+//				strcpy(numeDestinatie, c.numeDestinatie);
+//			}
+//			else {
+//				this->numeDestinatie = nullptr;
+//			}
 //		}
 //		return *this;
 //	}
@@ -60,5 +73,12 @@
 //
 //	c2.setNumeDestinatie("Ibiza");
 //	c2.afisare();
+//
+//	try {
+//		c1.setNumeDestinatie(nullptr);
+//	}
+//	catch (exception& e){
+//		cout << endl << "DATE INVALIDE";
+//	}
 //
 //}

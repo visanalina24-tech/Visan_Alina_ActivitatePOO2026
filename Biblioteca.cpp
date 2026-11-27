@@ -42,7 +42,7 @@
 //		}
 //	}
 //	~Biblioteca() {
-//		if (ratinguri != 0) {
+//		if (ratinguri != nullptr) {
 //			delete[] this->ratinguri;
 //		}
 //	}
