@@ -39,5 +39,8 @@
     <ClCompile Include="Biblioteca.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Florarie.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

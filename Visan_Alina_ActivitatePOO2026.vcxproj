@@ -145,6 +145,7 @@
     <ClCompile Include="Depozit.cpp" />
     <ClCompile Include="EXEMPLU EXAMEN REZOLVAT SALA EVENIMENTE.cpp" />
     <ClCompile Include="ExempluTestRezolvat.cpp" />
+    <ClCompile Include="Florarie.cpp" />
     <ClCompile Include="Masina.cpp" />
     <ClCompile Include="Vaccine.cpp" />
   </ItemGroup>
