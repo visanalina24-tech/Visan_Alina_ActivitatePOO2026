@@ -143,6 +143,7 @@
     <ClCompile Include="Biblioteca.cpp" />
     <ClCompile Include="Calatorie.cpp" />
     <ClCompile Include="Depozit.cpp" />
+    <ClCompile Include="Editura.cpp" />
     <ClCompile Include="EXEMPLU EXAMEN REZOLVAT SALA EVENIMENTE.cpp" />
     <ClCompile Include="ExempluTestRezolvat.cpp" />
     <ClCompile Include="Florarie.cpp" />
