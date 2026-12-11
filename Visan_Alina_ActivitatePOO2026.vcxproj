@@ -149,6 +149,7 @@
     <ClCompile Include="Florarie.cpp" />
     <ClCompile Include="Masina.cpp" />
     <ClCompile Include="Vaccine.cpp" />
+    <ClCompile Include="Vehicul.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
